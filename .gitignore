@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.angular/
+__pycache__/
+.pytest_cache/
+secrets.h
+*.h5
+*.keras
+.env
