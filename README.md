@@ -1,6 +1,6 @@
 # Fall detection
 
-Detects falls with a wearable sensor and a camera, and alerts a web dashboard at once. Mini-project by **Rane Belfayez and Amen Allah Hadded** at ISET'Com (2024-2025), supervised by Sejir Khoujet Elkhil.
+Detects falls with a wearable sensor and a camera, and alerts a web dashboard at once. Mini-project by **Amen Allah Hadded** at ISET'Com (2024-2025).
 
 ![Dashboard with a live alert](docs/dashboard.jpg)
 
